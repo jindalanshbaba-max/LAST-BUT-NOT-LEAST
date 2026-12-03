@@ -1,0 +1,6 @@
+{
+  "name": "Aaj to Kal Academy",
+  "description": "Interactive smart-TV touch whiteboard for teachers with PDF annotation, multi-touch palm erase, shapes, and YouTube live polling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
